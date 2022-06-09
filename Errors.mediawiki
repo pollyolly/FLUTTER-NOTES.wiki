@@ -2,15 +2,19 @@ Errors:
 ```
 Textfield/Textform Assertion Errors
 ```
-Cause: 
 ```
+Cause: 
 Textfield inside Row()
+Solution:
+Remove Row
 ```
 Errors:
 ```
 Expanded Errors
 ```
-Cause: 
 ```
+Cause: 
 Using Expanded in some columns
+Solution:
+Remove columns
 ```
