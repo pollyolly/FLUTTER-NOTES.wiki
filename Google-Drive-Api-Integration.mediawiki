@@ -11,3 +11,7 @@ App check
 API
 Storage -> Register app
 ```
+Enable Google Drive Api
+```
+https://console.cloud.google.com/apis/api/drive.googleapis.com
+```
