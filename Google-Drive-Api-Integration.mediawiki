@@ -1,0 +1,13 @@
+=== Firebase Settings ===
+Authentication
+```
+Signin method -> Signin Provider
+Email
+Google
+
+```
+App check
+```
+API
+Storage -> Register app
+```
