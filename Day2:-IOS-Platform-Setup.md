@@ -14,6 +14,13 @@ Also Apple Silicon Run the command Below
 ```
 $ sudo gem uninstall ffi && sudo gem install ffi -- --enable-libffi-alloc
 ```
+### Setup Simulator
+```vim
+$ xcodebuild -downloadPlatform iOS
+```
+```vim
+$ open -a Simulator
+```
 ### Troubleshoot
 ```
 ERROR:  Error installing cocoapods:
