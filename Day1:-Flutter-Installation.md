@@ -41,5 +41,6 @@ $source $HOME./zshrc
 Check the current PATH and Verify flutter command if running
 ```vim
 $ echo $PATH
+
 $ which flutter
 ```
