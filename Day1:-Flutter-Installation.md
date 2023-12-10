@@ -17,7 +17,7 @@ $mkdir dev-flutter
 Copy the SDK inside the dev-flutter folder
 ```vim
 $unzip ~/Downloads/flutter_macos_3.16.3-stable.zip
-$mv flutter_macos_3.16.3-stable dev-flutter
+$mv flutter dev-flutter
 ```
 #### Add the permanent PATH of your Flutter SDK
 Check the shell your are using
