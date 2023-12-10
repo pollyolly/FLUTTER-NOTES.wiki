@@ -10,3 +10,7 @@ Install Cocoapods
 ```vim
 $ sudo gem install cocoapods
 ```
+Also Apple Silicon Run the command Below
+```
+$ sudo gem uninstall ffi && sudo gem install ffi -- --enable-libffi-alloc
+```
