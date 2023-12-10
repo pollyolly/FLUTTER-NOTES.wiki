@@ -21,5 +21,5 @@ ERROR:  Error installing cocoapods:
 	drb requires Ruby version >= 2.7.0. The current ruby version is 2.6.10.210.
 ```
 ```
-$ gem install drb -v 2.0.5
+$ sudo gem install drb -v 2.0.5
 ```
