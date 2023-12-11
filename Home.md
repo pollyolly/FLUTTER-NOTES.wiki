@@ -1,6 +1,6 @@
 ### Flutter-Notes
 ### Configuration Files
-Android
+#### Android
 ```vim
 app/src/main/AndroidManifest.xml
 app/build.gradle
@@ -10,7 +10,7 @@ android/build.gradle
 android/key.properties
 pubspec.yaml
 ```
-IOS
+#### IOS
 ```vim
 ios/runner/AppDelegate.swift
 ```
@@ -19,19 +19,19 @@ ios/runner/AppDelegate.swift
 https://www.youtube.com/watch?v=tun0HUHaDuE
 ```
 ### Commands
-Check installation if correct
+#### Check installation if correct
 ```vim
 $ flutter doctor
 ```
-Remove flutter packages
+#### Remove flutter packages
 ```
 $ flutter clean
 ```
-Re-install flutter packages
+#### Re-install flutter packages
 ```
 $ flutter pub get
 ```
-Install Flutter package
+#### Install Flutter package
 ```vim
 $flutter pub add sqflite 
 $flutter pub add path
