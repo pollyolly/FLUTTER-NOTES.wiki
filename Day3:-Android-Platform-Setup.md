@@ -6,6 +6,13 @@ Accept Android Studio License
 ```vim
 $ flutter doctor --android-licenses
 ```
+### Install Android SDK Command-line Tools
+```
+1. Open Android
+2. Go To "SDK Manager"
+3. Click "SDK Tools" Tab
+4. In the list check "Android SDK Command-line Tools"
+```
 
 ### Troubleshoot
 ```
