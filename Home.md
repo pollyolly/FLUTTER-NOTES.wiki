@@ -88,12 +88,13 @@ signingConfigs {
            signingConfig signingConfigs.release
        }
    }
-   
-   //You need to run
-//Note This will remove flutter packages
-flutter clean
-//Reinstall the packages
-flutter pub get
+```
+Then you need to run the Commands below
+```vim   
+// Note This will remove flutter packages
+$ flutter clean
+// Reinstall the packages
+$ flutter pub get
 ```
 ### Generate credentials in Firebase
 google-services.json
