@@ -23,12 +23,9 @@ https://www.youtube.com/watch?v=tun0HUHaDuE
 ```vim
 $ flutter doctor
 ```
-#### Remove Flutter packages
-```vim
-$ flutter clean
-```
 #### Re-install Flutter packages
 ```vim
+$ flutter clean
 $ flutter pub get
 ```
 #### Install Flutter package
