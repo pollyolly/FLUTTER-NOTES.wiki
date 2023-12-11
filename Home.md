@@ -46,7 +46,7 @@ https://www.sqlitetutorial.net/tryit/
 
 [Android Deployment](https://docs.flutter.dev/deployment/android)
 
-CMD:
+Command-line:
 ```vim
 keytool -genkey -v -keystore F:\Desktop\dev-flutter-projects\imoney-saver-keystore.jks -storetype JKS -keyalg RSA -keysize 2048 -validity 10000 -alias upload
 ```
