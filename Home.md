@@ -36,7 +36,7 @@ $ flutter pub get
 $flutter pub add sqflite 
 $flutter pub add path
 ```
-### Generate Release apk
+#### Generate Release apk
 ```vim
 $flutter build apk --split-per-abi
 
