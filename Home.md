@@ -1,6 +1,6 @@
 ### Flutter-Notes
-### Configuration Files
-#### Android
+### Flutter Configuration Files
+Android
 ```vim
 app/src/main/AndroidManifest.xml
 app/build.gradle
@@ -10,7 +10,7 @@ android/build.gradle
 android/key.properties
 pubspec.yaml
 ```
-#### IOS
+IOS
 ```vim
 ios/runner/AppDelegate.swift
 ```
@@ -19,21 +19,21 @@ ios/runner/AppDelegate.swift
 https://www.youtube.com/watch?v=tun0HUHaDuE
 ```
 ### Commands
-#### Check installation if correct
+Check installation if correct
 ```vim
 $ flutter doctor
 ```
-#### Re-install Flutter packages
+Re-install Flutter packages
 ```vim
 $ flutter clean
 $ flutter pub get
 ```
-#### Install Flutter package
+Install Flutter package
 ```vim
 $flutter pub add sqflite 
 $flutter pub add path
 ```
-#### Generate Release apk
+### Generate Release apk
 ```vim
 $flutter build apk --split-per-abi
 
@@ -52,7 +52,7 @@ https://docs.flutter.dev/deployment/android
 Terminal:
 keytool -genkey -v -keystore F:\Desktop\dev-flutter-projects\imoney-saver-keystore.jks -storetype JKS -keyalg RSA -keysize 2048 -validity 10000 -alias upload
 ```
-#### IMONEY_SAVER/android/key.properties
+IMONEY_SAVER/android/key.properties
 ```vim
 storePassword=
 keyPassword=
@@ -61,7 +61,7 @@ storeFile=imoney-saver-keystore.jks
 
 //project/app/imoney-saver-keystore.jks
 ```
-#### app/build.gradle
+app/build.gradle
 ```vim
 //Add Before android Block
 def keystoreProperties = new Properties()
@@ -98,7 +98,7 @@ google-services.json
 ```vim
 Copy to project/android/app/google-services.json
 ```
-#### project/android/build.gradle
+project/android/build.gradle
 ```vim
 buildscript {
   repositories {
@@ -124,7 +124,7 @@ allprojects {
   }
 }
 ```
-#### project/android/app/build.gradle
+project/android/app/build.gradle
 ```vim
 apply plugin: 'com.google.gms.google-services'
 
