@@ -23,11 +23,11 @@ https://www.youtube.com/watch?v=tun0HUHaDuE
 ```vim
 $ flutter doctor
 ```
-#### Remove flutter packages
+#### Remove Flutter packages
 ```
 $ flutter clean
 ```
-#### Re-install flutter packages
+#### Re-install Flutter packages
 ```
 $ flutter pub get
 ```
