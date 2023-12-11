@@ -43,9 +43,11 @@ Location:
 https://www.sqlitetutorial.net/tryit/
 ```
 ### Generate keystore for Goole API in Windows
+
+[Android Deployment](https://docs.flutter.dev/deployment/android)
+
+CMD:
 ```vim
-https://docs.flutter.dev/deployment/android
-Terminal:
 keytool -genkey -v -keystore F:\Desktop\dev-flutter-projects\imoney-saver-keystore.jks -storetype JKS -keyalg RSA -keysize 2048 -validity 10000 -alias upload
 ```
 IMONEY_SAVER/android/key.properties
