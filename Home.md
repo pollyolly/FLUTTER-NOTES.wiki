@@ -55,7 +55,7 @@ https://docs.flutter.dev/deployment/android
 Terminal:
 keytool -genkey -v -keystore F:\Desktop\dev-flutter-projects\imoney-saver-keystore.jks -storetype JKS -keyalg RSA -keysize 2048 -validity 10000 -alias upload
 ```
-IMONEY_SAVER/android/key.properties
+#### IMONEY_SAVER/android/key.properties
 ```vim
 storePassword=
 keyPassword=
@@ -64,7 +64,7 @@ storeFile=imoney-saver-keystore.jks
 
 //project/app/imoney-saver-keystore.jks
 ```
-app/build.gradle
+#### app/build.gradle
 ```vim
 //Add Before android Block
 def keystoreProperties = new Properties()
@@ -100,7 +100,7 @@ google-services.json
 ```vim
 Copy to project/android/app/google-services.json
 ```
-project/android/build.gradle
+#### project/android/build.gradle
 ```vim
 buildscript {
   repositories {
@@ -126,7 +126,7 @@ allprojects {
   }
 }
 ```
-project/android/app/build.gradle
+#### project/android/app/build.gradle
 ```vim
 apply plugin: 'com.google.gms.google-services'
 
@@ -146,9 +146,11 @@ $flutter pub get
 ```
 ### Troubleshooting ###
 [Some runtime JAR files in the classpath have an incompatible version. Consider removing them from the classpath](https://flutterhq.com/questions-and-answers/1568/flutter-build-runtime-jar-files-in-the-classpath-should-have-the-same-version-these-files-were-found-in-the-classpath)
-
+```
+```
 [Shader compilation error](https://stackoverflow.com/questions/58380329/flutter-1-9-d-skia-5106-shader-compilation-error)
-
+```
+```
 [throw PlatformException(code: errorCode, message: errorMessage as String, details: errorDetails, stacktrace: errorStacktrace)](https://stackoverflow.com/questions/70230784/throw-platformexceptioncode-errorcode-message-errormessage-as-string-detail)
 ```vim
 //Possible you overlook to set/use the released keystore (SHA1 or SHA256) in Firebase
