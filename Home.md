@@ -14,10 +14,6 @@ IOS
 ```vim
 ios/runner/AppDelegate.swift
 ```
-### Installation
-```vim
-https://www.youtube.com/watch?v=tun0HUHaDuE
-```
 ### Commands
 Check installation if correct
 ```vim
