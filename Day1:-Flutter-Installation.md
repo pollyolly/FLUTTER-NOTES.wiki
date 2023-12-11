@@ -1,12 +1,12 @@
 ## M1
-Download Flutter SDK
+### Download Flutter SDK
 
 [Flutter SDK Apple Silicon](https://storage.googleapis.com/flutter_infra_release/releases/stable/macos/flutter_macos_arm64_3.16.3-stable.zip)
 or
 ```vim
 $ git clone https://github.com/flutter/flutter.git -b stable
 ```
-Install rosetta and agree to license 
+### Install rosetta and agree to license 
 ```vim
 $sudo softwareupdate --install-rosetta --agree-to-license
 ```
@@ -19,7 +19,7 @@ Copy the SDK inside the dev-flutter folder
 $unzip ~/Downloads/flutter_macos_3.16.3-stable.zip
 $mv flutter dev-flutter
 ```
-#### Add the permanent PATH of your Flutter SDK
+### Add the permanent PATH of your Flutter SDK
 Check the shell your are using
 ```vim
 $echo $SHELL
