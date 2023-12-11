@@ -19,15 +19,19 @@ ios/runner/AppDelegate.swift
 https://www.youtube.com/watch?v=tun0HUHaDuE
 ```
 ### Commands
+Check installation if correct
 ```vim
-$flutter doctor
+$ flutter doctor
 ```
-### VS Code
-To create new Flutter app in Vs Code
-```vim
-Hold Ctrl + Hold Shift + P 
+Remove flutter packages
 ```
-### VS Code Terminal Intallation Flutter packages
+$ flutter clean
+```
+Re-install flutter packages
+```
+$ flutter pub get
+```
+Install Flutter package
 ```vim
 $flutter pub add sqflite 
 $flutter pub add path
