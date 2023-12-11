@@ -91,10 +91,15 @@ $ flutter clean
 // Reinstall the packages
 $ flutter pub get
 ```
-### Generate credentials in Firebase
-google-services.json
+### Generate Credentials in Firebase
+In Firebase create the google-services.json
 ```vim
-Copy to project/android/app/google-services.json
+1. [Firebase] Project Overview -> Project Settings -> General Tab
+2. Download google-services.json
+```
+Copy google-services.json to your Android app
+```vim
+project/android/app/google-services.json
 ```
 project/android/build.gradle
 ```vim
