@@ -40,7 +40,10 @@ $ sudo gem install activesupport -v 6.1.7.6
 ```
 Exception: Error running pod install
 ```vim
+$ cd money_saver/
+$ rm -r ios/
+$ flutter create --platform ios .
 $ cd money_saver/ios/
-$ gem install ffi
+$ arch -x86_64 pod install
 $ pod install
 ```
