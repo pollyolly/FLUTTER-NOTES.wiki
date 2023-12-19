@@ -65,3 +65,9 @@ ERROR: Error (Xcode): ../../../.pub-cache/hosted/pub.dev/firebase_core-1.24.0/li
 ```
 $ flutter pub upgrade --major-versions
 ```
+```
+ERROR: CocoaPods's specs repository is too out-of-date to satisfy dependencies.
+```
+```
+$pod install --repo-update
+```
