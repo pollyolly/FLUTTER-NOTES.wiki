@@ -47,3 +47,8 @@ $ cd money_saver/ios/
 $ arch -x86_64 pod install
 $ pod install
 ```
+Error: The method 'File.create' has fewer named arguments than those of overridden method 'File.create'.
+```vim
+$ flutter clean
+$ dart pub upgrade
+```
