@@ -38,7 +38,9 @@ ERROR:  Error installing cocoapods:
 ```vim
 $ sudo gem install activesupport -v 6.1.7.6
 ```
+```
 Exception: Error running pod install
+```
 ```vim
 $ cd money_saver/
 $ rm -r ios/
@@ -46,9 +48,20 @@ $ flutter create --platform ios .
 $ cd money_saver/ios/
 $ arch -x86_64 pod install
 $ pod install
+$ open -a Simulator
+$ flutter run
 ```
-Error: The method 'File.create' has fewer named arguments than those of overridden method 'File.create'.
+```
+ERROR: The method 'File.create' has fewer named arguments than those of overridden method 'File.create'.
+```
 ```vim
 $ flutter clean
 $ dart pub upgrade
+```
+```
+ERROR: Error (Xcode): ../../../.pub-cache/hosted/pub.dev/firebase_core-1.24.0/lib/src/firebase_app.dart:18:25: Error: Member not found:
+'FirebaseAppPlatform.verifyExtends'.
+```
+```
+$ flutter pub upgrade --major-versions
 ```
