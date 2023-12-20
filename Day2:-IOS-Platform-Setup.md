@@ -21,6 +21,11 @@ $ xcodebuild -downloadPlatform iOS
 ```vim
 $ open -a Simulator
 ```
+### Run Project
+```
+$ open -a Simulator
+$ flutter run
+```
 ### Troubleshoot
 ```
 ERROR:  Error installing cocoapods:
