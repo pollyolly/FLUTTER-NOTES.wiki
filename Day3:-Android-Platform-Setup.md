@@ -14,7 +14,15 @@
 ```vim
 $ flutter doctor --android-licenses
 ```
-
+### Run Project
+```
+1. Open Android
+2. Open Virtual Device Manager
+3. Choose your Emulator
+```
+```
+$ flutter run
+```
 ### Troubleshoot
 ```
 cmdline-tools component is missing
